@@ -1,0 +1,4 @@
+adafruit-circuitpython-bme280
+pyserial
+requests
+scikit-learn
